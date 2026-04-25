@@ -76,7 +76,7 @@ I'm an **AI Engineer** based in Nepal with a deep focus on **Machine Learning**,
 
 ---
 
-## 🎯 2025 Goals
+## 🎯 2026 Goals
 
 - [ ] Build and deploy a full end-to-end ML pipeline
 - [ ] Contribute to open-source AI/ML repositories
