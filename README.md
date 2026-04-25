@@ -15,11 +15,11 @@
 
 ## 🧠 About Me
 
-I'm an **AI Engineer** based in Nepal with a deep focus on **Machine Learning**, **Deep Learning**, and building intelligent systems that solve real-world problems. I'm passionate about turning cutting-edge research into production-ready AI applications, and I bring both technical depth and project leadership to everything I build.
+I'm an **AI Engineer** based in Nepal with a deep focus on **Machine Learning**, **Deep Learning**, and building intelligent systems that solve real world problems. I'm passionate about turning cutting edge research into production-ready AI applications, and I bring both technical depth and project leadership to everything I build.
 
-- 🔭 Currently building AI-powered tools and exploring large language model applications
+- 🔭 Currently building AI powered tools and exploring large language model applications
 - 🧪 Passionate about computer vision, NLP, and generative AI
-- 🌱 Always learning — currently deepening expertise in transformer architectures and MLOps
+- 🌱 Always learning ,currently deepening expertise in transformer architectures and MLOps
 - 🤝 Open to collaborating on impactful AI/ML projects
 - 📍 Based in Nepal 🇳🇵
 
@@ -99,6 +99,6 @@ I'm always open to interesting conversations, collaborations, or opportunities i
 
 *"The best way to predict the future is to build it with AI."*
 
-⭐ If you find my work useful, consider starring a repo — it means a lot!
+⭐ If you find my work useful, consider starring a repo , it means a lot!
 
-</div>
+</div>0
